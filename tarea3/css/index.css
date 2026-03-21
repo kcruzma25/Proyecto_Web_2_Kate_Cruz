@@ -1,0 +1,328 @@
+body{
+
+    background:#E9DFD2;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    color:#3F3A33;
+
+}
+
+.hero-banner{
+
+    height:90vh;
+
+    background-image:url("../imagenes/banner2.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    position:relative;
+
+}
+
+.hero-banner::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,0.35);
+
+}
+
+.hero-overlay{
+
+    position:relative;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.hero-title{
+
+    font-size:56px;
+
+    font-weight:700;
+
+    text-shadow:0 4px 20px rgba(0,0,0,0.6);
+
+}
+
+
+
+.hero-subtitle{
+
+    font-size:20px;
+
+    margin-top:10px;
+
+    margin-bottom:25px;
+
+}
+
+.btn-reserva{
+
+    background:#4FA9C2;
+
+    color:white;
+
+    padding:12px 32px;
+
+    border-radius:40px;
+
+    font-weight:600;
+
+    border:none;
+
+}
+
+.btn-reserva:hover{
+
+    background:#5FA7C8;
+
+}
+
+.frase-turistica{
+
+    background:#D6C6B4;
+
+    padding:50px 20px;
+
+    font-size:22px;
+
+}
+
+
+.titulo-seccion{
+
+    margin-bottom:50px;
+
+    font-weight:700;
+
+    color:#2F6FA0;
+
+}
+
+.servicios{
+
+    padding:80px 20px;
+
+    background:white;
+
+}
+
+
+
+.icon-circle{
+
+    width:95px;
+
+    height:95px;
+
+    background:#5FA7C8;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:auto;
+
+    margin-bottom:15px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+
+}
+
+
+.icon-circle img{
+
+    width:45px;
+
+}
+
+
+.playas{
+
+    background:#E9DFD2;
+
+    padding:80px 20px;
+
+}
+
+
+
+.playa-img{
+
+    width:100%;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+
+}
+
+
+.video-seccion{
+
+    padding:80px 20px;
+
+    background:white;
+
+}
+
+
+.mapa{
+
+    background:#E9DFD2;
+
+    padding:80px 0;
+
+}
+
+.reserva{
+
+    background:#D6C6B4;
+
+    padding:80px 20px;
+
+}
+
+.form-reserva input,
+.form-reserva textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    border:1px solid #ccc;
+
+    margin-bottom:15px;
+
+}
+
+.form-reserva textarea{
+
+    height:120px;
+
+}
+
+.mensaje-reserva{
+
+    margin-top:20px;
+
+    padding:18px;
+
+    background:#e6f4ea;
+
+    color:#1b5e20;
+
+    border-left:6px solid #43A8C3;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+}
+
+
+
+.audio{
+
+    margin-top:40px;
+
+}
+
+.footer{
+
+    background:#2F6FA0;
+
+    color:white;
+
+    padding:25px;
+
+}
+
+
+.whatsapp{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    z-index:1000;
+
+}
+
+.whatsapp img{
+
+    width:60px;
+
+    border-radius:50%;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+
+}
+
+
+#scrollTop{
+
+    display:none;
+
+    position:fixed;
+
+    bottom:25px;
+
+    left:25px;
+
+    width:55px;
+
+    height:55px;
+
+    background:#4FA9C2;
+
+    color:white;
+
+    border:none;
+
+    border-radius:50%;
+
+    font-size:22px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.25);
+
+    cursor:pointer;
+
+}
+
+
+
+#scrollTop:hover{
+
+    background:#5FA7C8;
+
+}
