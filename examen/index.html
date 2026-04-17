@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAventura Tours - Monteverde</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" href="imagenes/favicon.png" type="image/png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+
+</head>
+<body>
+
+    <nav id="navbarPrincipal" class="navbar navbar-expand-lg fixed-top barra-navegacion">
+        <div class="container contenedor-menu">
+
+            <a class="navbar-brand marca d-flex align-items-center" href="#inicio">
+                <img src="imagenes/logotipo.png" alt="Logotipo EcoAventura Tours" class="logo-menu img-fluid">
+                <span>EcoAventura Tours</span>
+            </a>
+
+            <button class="navbar-toggler menu-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav ms-auto text-center">
+                    <li class="nav-item">
+                        <a class="nav-link opcion-menu" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link opcion-menu" href="#actividades">Actividades</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link opcion-menu" href="#hospedaje">Hospedaje</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link opcion-menu" href="#restaurantes">Restaurantes</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle opcion-menu" href="#" id="submenuHoteles" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Hoteles
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="submenuHoteles">
+                            <li>
+                                <a class="dropdown-item" href="https://www.booking.com/Share-glRuM3" target="_blank" rel="noopener noreferrer">
+                                    Opción 1 Booking
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="https://www.booking.com/Share-CAqsjT" target="_blank" rel="noopener noreferrer">
+                                    Opción 2 Booking
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link opcion-menu" href="#contacto">Contáctenos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner-principal d-flex align-items-center text-center" id="inicio">
+        <div class="container contenido-banner">
+
+            <h1 class="wow animate__animated animate__fadeInDown">
+                Vení a conocer Monteverde
+            </h1>
+
+            <p class="wow animate__animated animate__fadeInUp" data-wow-delay="0.3s">
+                Naturaleza, aventura y paisajes inolvidables en uno de los destinos más especiales de Costa Rica.
+            </p>
+
+            <a href="#actividades" class="btn boton-banner wow animate__animated animate__zoomIn" data-wow-delay="0.5s">
+                Ver actividades
+            </a>
+
+        </div>
+    </header>
+
+    <section id="actividades" class="seccion actividades">
+        <div class="container">
+        <h2 class="titulo-seccion text-center wow animate__animated animate__fadeInUp">Actividades</h2>
+
+            <div class="row text-center g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-actividad wow animate__animated animate__fadeInUp" data-wow-duration="0.9s">
+                        <img src="imagenes/foto2.jpg" alt="Puentes colgantes en Monteverde" class="img-fluid foto-actividad">
+                        <h5>Puentes colgantes</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-actividad wow animate__animated animate__fadeInUp" data-wow-delay="0.15s" data-wow-duration="0.9s">
+                        <img src="imagenes/foto3.jpg" alt="Canopy en Monteverde" class="img-fluid foto-actividad">
+                        <h5>Canopy</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-actividad wow animate__animated animate__fadeInUp" data-wow-delay="0.3s" data-wow-duration="0.9s">
+                        <img src="imagenes/foto4.jpg" alt="Tour nocturno en Monteverde" class="img-fluid foto-actividad">
+                        <h5>Tour nocturno</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-actividad wow animate__animated animate__fadeInUp" data-wow-delay="0.45s" data-wow-duration="0.9s">
+                        <img src="imagenes/foto5.jpg" alt="Caminatas en Monteverde" class="img-fluid foto-actividad">
+                        <h5>Caminatas</h5>
+                    </div>
+                </div>
+            </div>
+
+            <div id="carouselMonteverde" class="carousel slide carousel-monteverde mt-5 wow animate__animated animate__fadeInUp" data-wow-delay="0.3s" data-bs-ride="carousel" data-bs-interval="2500" data-bs-pause="hover">
+                <div class="carousel-inner rounded-4 shadow">
+                    <div class="carousel-item active">
+                        <img src="imagenes/foto6.jpg" class="d-block w-100 foto-carousel" alt="Paisaje de Monteverde">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/foto7.jpg" class="d-block w-100 foto-carousel" alt="Bosque nuboso de Monteverde">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="imagenes/foto8.jpg" class="d-block w-100 foto-carousel" alt="Experiencia turística en Monteverde">
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselMonteverde" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselMonteverde" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="hospedaje" class="seccion hospedaje">
+        <div class="container">
+            <h2 class="titulo-seccion text-center wow animate__animated animate__fadeInUp">Hospedaje</h2>
+            <p class="texto-seccion text-center wow animate__animated animate__fadeInUp" data-wow-delay="0.2s">
+                Te compartimos dos opciones recomendadas para que organices tu estadía en Monteverde.
+            </p>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-6">
+                    <div class="card-hospedaje wow animate__animated animate__fadeInLeft" data-wow-duration="0.9s">
+                        <img src="imagenes/foto10.jpg" alt="Hospedaje en Monteverde" class="img-fluid foto-hospedaje">
+                        <div class="contenido-hospedaje">
+                            <h4>Opción 1 de hospedaje</h4>
+                            <p>
+                                Ideal para una experiencia rodeada de naturaleza, con fácil acceso a actividades y vistas increíbles.
+                            </p>
+                            <a href="https://www.booking.com/Share-glRuM3" target="_blank" class="btn boton-hospedaje" rel="noopener noreferrer">
+                                Ver hospedaje
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="card-hospedaje wow animate__animated animate__fadeInRight" data-wow-duration="0.9s">
+                        <img src="imagenes/foto9.jpg" alt="Hotel recomendado en Monteverde" class="img-fluid foto-hospedaje">
+                        <div class="contenido-hospedaje">
+                            <h4>Opción 2 de hospedaje</h4>
+                            <p>
+                                Una alternativa cómoda y acogedora para descansar después de disfrutar los tours y caminatas.
+                            </p>
+                            <a href="https://www.booking.com/Share-CAqsjT" target="_blank" class="btn boton-hospedaje" rel="noopener noreferrer">
+                                Ver hospedaje
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="restaurantes" class="seccion restaurantes">
+        <div class="container">
+            <h2 class="titulo-seccion text-center wow animate__animated animate__fadeInUp">Restaurantes</h2>
+
+            <div class="row text-center g-4">
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-restaurante wow animate__animated animate__zoomIn" data-wow-duration="0.8s">
+                        <i class="bi bi-tree-fill icono-restaurante"></i>
+                        <h5>Tree House Restaurante & Café</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-restaurante wow animate__animated animate__zoomIn" data-wow-duration="0.8s">
+                        <i class="bi bi-cup-hot-fill icono-restaurante"></i>
+                        <h5>Bistro Bon Appetit</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-restaurante wow animate__animated animate__zoomIn" data-wow-duration="0.8s">
+                        <i class="bi bi-flower1 icono-restaurante"></i>
+                        <h5>Restaurante Morpho's</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card-restaurante wow animate__animated animate__zoomIn" data-wow-delay="0.15s" data-wow-duration="0.8s">
+                        <i class="bi bi-stars icono-restaurante"></i>
+                        <h5>Tramonti</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion pdf-seccion text-center wow animate__animated animate__fadeInUp" data-wow-duration="0.9s">
+        <div class="container">
+            <h2 class="titulo-seccion titulo-blanco">Duración del viaje</h2>
+            <p class="texto-blanco">
+                Consulta el documento con tiempos estimados desde diferentes puntos del país.
+            </p>
+            <a href="pdf/duracion.pdf" target="_blank" class="btn boton-pdf" rel="noopener noreferrer">
+                Ver PDF
+            </a>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion contacto wow animate__animated animate__fadeInUp" data-wow-duration="0.9s">
+        <div class="container text-center">
+            <h2 class="titulo-seccion">Contáctenos</h2>
+            <p class="texto-seccion">
+                Estamos para ayudarte a planear una experiencia inolvidable en Monteverde.
+            </p>
+
+            <p><i class="bi bi-telephone-fill"></i> +506 8745-2198</p>
+            <p><i class="bi bi-envelope-fill"></i> info@ecoaventuratours.com</p>
+
+            <div class="redes-sociales">
+                <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram" rel="noopener noreferrer">
+                    <i class="bi bi-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/" target="_blank" aria-label="TikTok" rel="noopener noreferrer">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer text-center">
+        EcoAventura Tours © 2026
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <button id="btnTop" class="boton-top" aria-label="Volver arriba">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script>
+        new WOW({
+            boxClass: 'wow',
+            animateClass: 'animate__animated',
+            offset: 90,
+            mobile: true,
+            live: true
+        }).init();
+
+        const btnTop = document.getElementById("btnTop");
+        const navbar = document.getElementById("navbarPrincipal");
+        const menuLinks = document.querySelectorAll('.opcion-menu:not(.dropdown-toggle)');
+        const dropdownToggle = document.getElementById('submenuHoteles');
+        const secciones = document.querySelectorAll('header[id], section[id]');
+        const menuCollapse = document.getElementById('menuPrincipal');
+        const bsCollapse = new bootstrap.Collapse(menuCollapse, { toggle: false });
+
+        function manejarScrollUI() {
+            const scrollY = window.scrollY;
+
+            if (scrollY > 30) {
+                navbar.classList.add('navbar-scroll');
+            } else {
+                navbar.classList.remove('navbar-scroll');
+            }
+
+            if (scrollY > 250) {
+                btnTop.classList.add('mostrar');
+            } else {
+                btnTop.classList.remove('mostrar');
+            }
+        }
+
+        window.addEventListener('scroll', manejarScrollUI);
+        manejarScrollUI();
+
+        btnTop.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        menuLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth < 992 && menuCollapse.classList.contains('show')) {
+                    bsCollapse.hide();
+                }
+            });
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    menuLinks.forEach(link => {
+                        link.classList.toggle('activo', link.getAttribute('href') === `#${id}`);
+                    });
+                }
+            });
+        }, {
+            threshold: 0.45,
+            rootMargin: '-80px 0px -35% 0px'
+        });
+
+        secciones.forEach(seccion => observer.observe(seccion));
+    </script>
+
+</body>
+</html>
