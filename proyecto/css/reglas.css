@@ -1,0 +1,194 @@
+@media (max-width: 575.98px) {
+  .site-header .brand-logo{max-height:42px}
+  .hero{padding:4.7rem 0 3rem}
+  .hero .btn-lg,.btn-brand,.btn-outline-brand,.btn-soft{width:100%}
+  .product-meta{flex-direction:column;align-items:stretch}
+  .product-meta .btn{width:100%}
+  .cart-row{grid-template-columns:1fr;text-align:center}
+  .sticky-summary{position:static}
+  .whatsapp-float,.scroll-top{width:48px;height:48px;right:14px}
+}
+
+@media (min-width: 576px) {
+  .hero .btn-lg{min-width:200px}
+}
+
+@media (min-width: 768px) {
+  .icon-card,.promo-card,.product-card,.branch-card{height:100%}
+}
+
+@media (min-width: 992px) {
+  .navbar-nav{align-items:center}
+}
+
+@media (min-width: 1200px) {
+  .container{max-width:1140px}
+}
+
+@media (max-width: 767.98px) {
+  .products-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .products-hero .hero-art img {
+    height: 260px;
+  }
+
+  .category-pill__circle {
+    width: 100px;
+    height: 100px;
+  }
+
+  .category-pill__circle img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .product-card__media {
+    height: 220px;
+  }
+
+  .product-card__media img {
+    height: 170px;
+  }
+
+  .product-meta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .product-meta .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .cart-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .cart-hero-media img {
+    height: 240px;
+  }
+
+  .cart-item-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .cart-item-media {
+    margin: 0 auto;
+  }
+
+  .cart-item-controls {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .benefits-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .benefits-hero-media img {
+    height: 240px;
+  }
+
+  .benefits-mini-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefits-panel {
+    padding: 1.5rem;
+  }
+}
+@media (max-width: 767.98px) {
+  .insurance-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .insurance-hero-media img {
+    height: 240px;
+  }
+
+  .insurance-mini-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .insurance-panel {
+    padding: 1.5rem;
+  }
+
+  .insurer-logo {
+    max-width: 120px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .promo-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .promo-hero-media img {
+    height: 240px;
+  }
+
+  .promo-card-media {
+    height: 220px;
+  }
+
+  .promo-card-media img {
+    height: 170px;
+  }
+}
+@media (max-width: 767.98px) {
+  .branches-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .branches-hero-media img {
+    height: 240px;
+  }
+
+  .branch-card-media {
+    height: 220px;
+  }
+
+  .branches-panel {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .special-prices-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .special-prices-hero-media img {
+    height: 240px;
+  }
+
+  .special-price-value {
+    font-size: 2.7rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .contact-hero {
+    padding: 4rem 0 3rem;
+  }
+
+  .contact-hero-media img {
+    height: 240px;
+  }
+
+  .contact-form-panel,
+  .contact-side-panel {
+    padding: 1.5rem;
+  }
+
+  .contact-info-grid {
+    grid-template-columns: 1fr;
+  }
+}

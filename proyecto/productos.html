@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farmacia Esencia</title>
+
+  <link rel="icon" type="image/png" href="imagenes/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="css/reglas.css">
+</head>
+
+<body>
+<header class="site-header sticky-top shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+        <img src="imagenes/logo.png" alt="Logo Farmacia Esencia" class="brand-logo img-fluid" loading="lazy">
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavProductos" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavProductos">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+          <li class="nav-item"><a class="nav-link" href="sucursales.html">Sucursales</a></li>
+          <li class="nav-item"><a class="nav-link" href="beneficios.html">Beneficios</a></li>
+          <li class="nav-item"><a class="nav-link active" href="productos.html">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="aseguradoras.html">Aseguradoras</a></li>
+          <li class="nav-item"><a class="nav-link" href="precios-especiales.html">Precios especiales</a></li>
+          <li class="nav-item"><a class="nav-link" href="carrito.html">Carrito</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+
+        <div class="nav-actions d-flex align-items-center gap-2 ms-lg-3 mt-3 mt-lg-0">
+          <a class="btn btn-outline-brand btn-sm px-3" href="contacto.html">Consulta rápida</a>
+          <a class="cart-chip position-relative" href="carrito.html" aria-label="Ir al carrito">
+            <i class="bi bi-bag-heart fs-5"></i>
+            <span class="cart-badge position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">0</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<a href="https://wa.me/50688887777" class="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp Farmacia Esencia">
+  <i class="bi bi-whatsapp"></i>
+</a>
+
+<button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+<main>
+  <section class="products-hero">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7 hero-copy wow animate__animated animate__fadeInUp">
+          <span class="eyebrow">Productos</span>
+          <h1 class="display-3 fw-bold mt-2 text-white">Catálogo completo para tu bienestar diario</h1>
+          <p class="lead mt-3">
+            Explorá medicamentos, cuidado personal, dermatología, naturales y productos para salud general con una presentación clara, moderna y fácil de recorrer.
+          </p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#categorias-destacadas" class="btn btn-light btn-lg">Ver categorías</a>
+            <a href="#catalogo-productos" class="btn btn-soft btn-lg">Ir al catálogo</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5 hero-art wow animate__animated animate__zoomIn">
+          <img src="imagenes/bannerproductos.jpg" alt="Catálogo de productos Farmacia Esencia" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="category-showcase pb-5" id="categorias-destacadas">
+    <div class="container">
+      <div class="category-box">
+        <h2 class="wow animate__animated animate__fadeInUp">Categorías destacadas</h2>
+
+        <div class="row g-4 justify-content-center">
+          <div class="col-6 col-md-4 col-lg">
+            <a href="#" class="category-pill filter-link" data-filter-target="salud-general">
+              <div class="category-pill__circle">
+                <img src="imagenes/productos/medicamentos.jpg" alt="Medicamentos">
+              </div>
+              <h3>Medicamentos</h3>
+            </a>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg">
+            <a href="#" class="category-pill filter-link" data-filter-target="dermatologia">
+              <div class="category-pill__circle">
+                <img src="imagenes/productos/dermatologia.jpg" alt="Dermatología">
+              </div>
+              <h3>Dermatología</h3>
+            </a>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg">
+            <a href="#" class="category-pill filter-link" data-filter-target="naturales">
+              <div class="category-pill__circle">
+                <img src="imagenes/productos/suplementos.jpg" alt="Suplementos">
+              </div>
+              <h3>Suplementos</h3>
+            </a>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg">
+            <a href="#" class="category-pill filter-link" data-filter-target="naturales">
+              <div class="category-pill__circle">
+                <img src="imagenes/productos/naturales.jpg" alt="Naturales">
+              </div>
+              <h3>Naturales</h3>
+            </a>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg">
+            <a href="#" class="category-pill filter-link" data-filter-target="cuidado-personal">
+              <div class="category-pill__circle">
+                <img src="imagenes/productos/cuidado.jpg" alt="Cuidado personal">
+              </div>
+              <h3>Cuidado personal</h3>
+            </a>
+          </div>
+
+          <div class="col-6 col-md-4 col-lg">
+            <a href="#" class="category-pill filter-link" data-filter-target="cronicos">
+              <div class="category-pill__circle">
+                <img src="imagenes/productos/cronicos.jpg" alt="Crónicos">
+              </div>
+              <h3>Crónicos</h3>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pb-5" id="catalogo-productos">
+    <div class="container">
+      <div class="filter-shell mb-4">
+        <div class="filter-title">Filtrá el catálogo por categoría</div>
+        <div class="filter-bar d-flex flex-wrap gap-2 justify-content-center">
+          <button class="btn btn-filter active" data-filter="all">Todos</button>
+          <button class="btn btn-filter" data-filter="cuidado-personal">Cuidado personal</button>
+          <button class="btn btn-filter" data-filter="cronicos">Crónicos</button>
+          <button class="btn btn-filter" data-filter="dermatologia">Dermatología</button>
+          <button class="btn btn-filter" data-filter="naturales">Naturales</button>
+          <button class="btn btn-filter" data-filter="salud-general">Salud general</button>
+        </div>
+      </div>
+
+      <div class="section-products-title">
+        <div>
+          <h2 class="mb-1">Productos disponibles</h2>
+          <p>Medicamentos y categorías completas con una imagen uniforme y mejor organización.</p>
+        </div>
+      </div>
+
+      <div class="row g-4 product-grid">
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="salud-general">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <span class="badge text-bg-danger">Popular</span>
+              <img src="imagenes/productos/ibuprofeno.jpg" alt="Ibuprofeno 400mg" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Ibuprofeno 400mg</h3>
+              <p>Alivio para dolor, fiebre e inflamación de uso frecuente.</p>
+              <div class="product-meta">
+                <strong>₡2,500</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Ibuprofeno 400mg" data-price="2500">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="salud-general">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/acetaminofen.jpg" alt="Acetaminofén 500mg" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Acetaminofén 500mg</h3>
+              <p>Opción práctica para dolor leve y control de fiebre.</p>
+              <div class="product-meta">
+                <strong>₡2,200</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Acetaminofén 500mg" data-price="2200">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="salud-general">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/alcohol.png" alt="Alcohol gel 500 ml" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Alcohol gel 500 ml</h3>
+              <p>Higiene práctica para el día a día en casa o trabajo.</p>
+              <div class="product-meta">
+                <strong>₡2,950</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Alcohol gel 500 ml" data-price="2950">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="salud-general">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <span class="badge text-bg-success">Nuevo</span>
+              <img src="imagenes/productos/omega3.jpg" alt="Omega 3 Premium" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Omega 3 Premium</h3>
+              <p>Apoyo nutricional para complementar tu rutina de bienestar.</p>
+              <div class="product-meta">
+                <strong>₡10,800</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Omega 3 Premium" data-price="10800">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="cuidado-personal">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/shampo.jpg" alt="Shampoo dermocalmante" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Shampoo dermocalmante</h3>
+              <p>Limpieza suave para una rutina diaria de cuidado personal.</p>
+              <div class="product-meta">
+                <strong>₡7,200</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Shampoo dermocalmante" data-price="7200">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="cuidado-personal">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/cepillo.jpg" alt="Cepillo dental suave" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Cepillo dental suave</h3>
+              <p>Cuidado oral práctico con cerdas suaves para uso diario.</p>
+              <div class="product-meta">
+                <strong>₡1,850</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Cepillo dental suave" data-price="1850">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="cuidado-personal">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/jabon.jpg" alt="Jabón dermatológico" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Jabón dermatológico</h3>
+              <p>Limpieza delicada para piel sensible y uso frecuente.</p>
+              <div class="product-meta">
+                <strong>₡3,400</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Jabón dermatológico" data-price="3400">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="cronicos">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <span class="badge text-bg-warning">Top</span>
+              <img src="imagenes/productos/glucometro.jpg" alt="Glucómetro Smart" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Glucómetro Smart</h3>
+              <p>Lectura visual simple para control frecuente de glucosa.</p>
+              <div class="product-meta">
+                <strong>₡18,900</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Glucómetro Smart" data-price="18900">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="cronicos">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/termometro.jpg" alt="Termómetro digital" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Termómetro digital</h3>
+              <p>Control rápido y claro de temperatura en casa.</p>
+              <div class="product-meta">
+                <strong>₡6,200</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Termómetro digital" data-price="6200">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="cronicos">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/presion.jpg" alt="Monitor de presión" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Monitor de presión</h3>
+              <p>Seguimiento práctico para control de salud en casa.</p>
+              <div class="product-meta">
+                <strong>₡24,500</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Monitor de presión" data-price="24500">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="dermatologia">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/protectorsolar.jpg" alt="Protector solar FPS 50" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Protector solar FPS 50</h3>
+              <p>Protección diaria con acabado ligero y cómodo.</p>
+              <div class="product-meta">
+                <strong>₡9,500</strong>
+                <button class="btn btn-sm btn-outline-brand" data-bs-toggle="modal" data-bs-target="#productModal" data-product="Protector solar FPS 50" data-price="₡9,500" data-description="Protección diaria con textura ligera, ideal para una rutina práctica de cuidado de la piel.">Detalles</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="dermatologia">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/crema.jpg" alt="Crema hidratante" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Crema hidratante</h3>
+              <p>Textura suave para cuidado diario y piel reseca.</p>
+              <div class="product-meta">
+                <strong>₡6,900</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Crema hidratante" data-price="6900">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="dermatologia">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/serum.jpg" alt="Sérum facial" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Sérum facial</h3>
+              <p>Cuidado complementario para una piel luminosa y fresca.</p>
+              <div class="product-meta">
+                <strong>₡11,700</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Sérum facial" data-price="11700">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="naturales">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/vitaminac.jpg" alt="Vitamina C Plus" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Vitamina C Plus</h3>
+              <p>Refuerzo diario práctico para complementar el bienestar.</p>
+              <div class="product-meta">
+                <strong>₡6,900</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Vitamina C Plus" data-price="6900">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="naturales">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/teverde.jpg" alt="Té verde digestivo" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Té verde digestivo</h3>
+              <p>Opción suave para una rutina diaria de bienestar.</p>
+              <div class="product-meta">
+                <strong>₡4,250</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Té verde digestivo" data-price="4250">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-sm-6 col-lg-4 col-xl-3 product-item" data-category="naturales">
+          <article class="product-card h-100">
+            <div class="product-card__media">
+              <img src="imagenes/productos/magnesio.jpg" alt="Magnesio natural" loading="lazy">
+            </div>
+            <div class="product-card__body">
+              <h3>Magnesio natural</h3>
+              <p>Apoyo nutricional para complementar tu rutina.</p>
+              <div class="product-meta">
+                <strong>₡8,900</strong>
+                <button class="btn btn-sm btn-brand add-to-cart" data-name="Magnesio natural" data-price="8900">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="back-bottom-wrap mt-5">
+        <a href="index.html" class="btn-back-bottom">
+          <i class="bi bi-arrow-left"></i>
+          Volver al inicio
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal fade" id="productModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-0">
+          <h2 class="modal-title h4" id="productModalTitle">Detalle del producto</h2>
+          <button class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body pt-0">
+          <p id="productModalDesc"></p>
+          <div class="d-flex justify-content-between align-items-center gap-3 flex-wrap">
+            <strong id="productModalPrice"></strong>
+            <button class="btn btn-brand add-modal-to-cart" data-name="" data-price="">Agregar al carrito</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer pt-5 pb-4 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <img src="imagenes/logo.png" alt="Farmacia Esencia" class="footer-logo img-fluid mb-3" loading="lazy">
+        <p>Farmacia Esencia combina una imagen moderna, navegación clara y una experiencia confiable para compras, consultas y beneficios.</p>
+      </div>
+
+      <div class="col-sm-6 col-lg-2">
+        <h5>Navegación</h5>
+        <ul class="footer-links list-unstyled">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="promociones.html">Promociones</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+        <h5>Horarios</h5>
+        <ul class="footer-links list-unstyled mb-0">
+          <li>Lunes a viernes: 8:00 a.m. – 8:00 p.m.</li>
+          <li>Sábado: 8:00 a.m. – 6:00 p.m.</li>
+          <li>Domingo: 9:00 a.m. – 2:00 p.m.</li>
+          <li>WhatsApp: +506 8888-7777</li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3">
+        <h5>Contacto</h5>
+        <ul class="footer-links list-unstyled mb-0">
+          <li>San José, Costa Rica</li>
+          <li>info@farmaciaesencia.cr</li>
+          <li>+506 2222-1010</li>
+          <li>Atención clara y cercana</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script>
+  new WOW().init();
+
+  const CART_KEY = "farmacia_esencia_cart";
+
+  function getCart() {
+    return JSON.parse(localStorage.getItem(CART_KEY)) || [];
+  }
+
+  function saveCart(cart) {
+    localStorage.setItem(CART_KEY, JSON.stringify(cart));
+    updateCartBadge();
+  }
+
+  function updateCartBadge() {
+    const badge = document.querySelector(".cart-badge");
+    if (!badge) return;
+
+    const cart = getCart();
+    const totalItems = cart.reduce((acc, item) => acc + item.quantity, 0);
+    badge.textContent = totalItems;
+  }
+
+  function addToCart(product) {
+    const cart = getCart();
+    const existing = cart.find(item => item.name === product.name);
+
+    if (existing) {
+      existing.quantity += 1;
+    } else {
+      cart.push({
+        name: product.name,
+        price: Number(product.price),
+        image: product.image,
+        quantity: 1
+      });
+    }
+
+    saveCart(cart);
+  }
+
+  const filterButtons = document.querySelectorAll('.btn-filter');
+  const productItems = document.querySelectorAll('.product-item');
+  const filterLinks = document.querySelectorAll('.filter-link');
+
+  function applyFilter(category) {
+    filterButtons.forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.filter === category);
+    });
+
+    if (category === 'all') {
+      productItems.forEach(item => {
+        item.style.display = 'block';
+      });
+      return;
+    }
+
+    productItems.forEach(item => {
+      item.style.display = item.dataset.category === category ? 'block' : 'none';
+    });
+  }
+
+  filterButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      applyFilter(button.dataset.filter);
+    });
+  });
+
+  filterLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const targetCategory = link.dataset.filterTarget;
+      applyFilter(targetCategory);
+      document.querySelector('#catalogo-productos').scrollIntoView({ behavior: 'smooth' });
+    });
+  });
+
+  document.addEventListener("click", function (e) {
+    const button = e.target.closest(".add-to-cart");
+    if (!button) return;
+
+    const card = button.closest(".product-card");
+    const image = card ? card.querySelector(".product-card__media img") : null;
+
+    const product = {
+      name: button.dataset.name,
+      price: button.dataset.price,
+      image: image ? image.getAttribute("src") : "imagenes/productos/default.png"
+    };
+
+    addToCart(product);
+  });
+
+  const productModal = document.getElementById('productModal');
+  if (productModal) {
+    productModal.addEventListener('show.bs.modal', function (event) {
+      const button = event.relatedTarget;
+      const product = button.getAttribute('data-product');
+      const price = button.getAttribute('data-price');
+      const description = button.getAttribute('data-description');
+
+      document.getElementById('productModalTitle').textContent = product;
+      document.getElementById('productModalPrice').textContent = price;
+      document.getElementById('productModalDesc').textContent = description;
+
+      const modalAddBtn = document.querySelector('.add-modal-to-cart');
+      if (modalAddBtn) {
+        modalAddBtn.dataset.name = product;
+        modalAddBtn.dataset.price = price.replace(/[₡,]/g, '');
+      }
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    const modalButton = e.target.closest(".add-modal-to-cart");
+    if (!modalButton) return;
+
+    const productName = modalButton.dataset.name;
+    const productPrice = modalButton.dataset.price;
+
+    const cardImage = document.querySelector('[data-product="' + productName + '"]')
+      ?.closest(".product-card")
+      ?.querySelector(".product-card__media img");
+
+    const product = {
+      name: productName,
+      price: productPrice,
+      image: cardImage ? cardImage.getAttribute("src") : "imagenes/productos/default.png"
+    };
+
+    addToCart(product);
+  });
+
+  updateCartBadge();
+</script>
